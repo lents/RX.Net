@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Rx.Net.BestPractices/Rx.Net.BestPractices.csproj" Id="57a0529b-eceb-4c89-be9e-9b30f3c8bebc" />
+  <Project Path="Rx.Net.ColdHot/Rx.Net.ColdHot.csproj" Id="18cab72b-2ce1-49e5-9f95-52df11841cd2" />
+  <Project Path="RX.Net.ErrorHandling/RX.Net.ErrorHandling.csproj" Id="80ccf48b-e576-4f5c-972a-a8a43f599799" />
+  <Project Path="RX.Net.Operators/RX.Net.Operators.csproj" Id="a07feb81-3ee1-4eb4-87fa-a01b0e39bc38" />
+  <Project Path="RX.Net.ProblemDemo/RX.Net.ProblemDemo.csproj" />
+  <Project Path="RX.Net.SolutionDemo/RX.Net.SolutionDemo.csproj" />
+</Solution>
